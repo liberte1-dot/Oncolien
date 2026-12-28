@@ -1,0 +1,54 @@
+{
+ "version": "v2-arx-simule-2026-12-15",
+ "type_modele": "ARX (7 horizons)",
+ "features": [
+  "gravite_l13",
+  "gravite_l12",
+  "gravite_l11",
+  "gravite_l10",
+  "gravite_l9",
+  "gravite_l8",
+  "gravite_l7",
+  "gravite_l6",
+  "gravite_l5",
+  "gravite_l4",
+  "gravite_l3",
+  "gravite_l2",
+  "gravite_l1",
+  "gravite",
+  "phase_sin",
+  "phase_cos",
+  "sous_chimio"
+ ],
+ "seuil": 0.061703182680913814,
+ "symptomes": [
+  "capacite_physique",
+  "capacite_travail_loisirs",
+  "etat_emotionnel",
+  "capacite_cognitive",
+  "capacite_sociale",
+  "niveau_fatigue",
+  "niveau_appetit",
+  "nausee_vomissement",
+  "douleurs_dyspnee_insomnies",
+  "niveau_constipation",
+  "niveau_diarrhees"
+ ],
+ "rappel_cible": 0.8,
+ "hyperparametres": {
+  "lags": 10
+ },
+ "calibration": "plancher",
+ "module": "modeles_oncolien",
+ "entraine_sur": "DONNEES SIMULEES - non clinique, valide uniquement la chaine technique",
+ "validation": {
+  "protocole": "validation croisee imbriquee par patient, 3 repetitions x 5 plis externes, 3 plis internes",
+  "pr_auc_imbriquee": 0.4007,
+  "pr_auc_persistance": 0.3568,
+  "brier": 0.0875,
+  "ece": 0.0104,
+  "rappel_au_seuil": 0.796,
+  "precision_au_seuil": 0.1808,
+  "jours_alertes": 0.5207
+ }
+}

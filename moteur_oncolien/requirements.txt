@@ -1,0 +1,16 @@
+streamlit>=1.50
+fastapi>=0.110
+uvicorn>=0.30
+httpx>=0.27
+pyjwt>=2.8
+psycopg[binary]>=3.2
+psycopg-pool>=3.2
+pandas
+numpy
+openpyxl
+xgboost
+scikit-learn
+scipy
+joblib
+altair
+pytest
